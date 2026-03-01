@@ -1,0 +1,59 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Home.master.cs" Inherits="BloodGroupFinderProject.Home" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="MasterPageDesign.css" rel="Stylesheet"/>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div class="FullBody">
+     <div class="TopNavigationBar">
+     <div class="AppLogo">
+     <img class="AppLogoImg" src="https://static.vecteezy.com/system/resources/previews/019/152/949/non_2x/hand-holding-a-drop-of-blood-world-blood-donor-day-blood-donation-illustration-donor-symbol-blood-donation-symbol-free-png.png" alt="Blood Logo" />
+     </div>
+     <div class="AppHeading">
+     <b>Blood Group Finder</b>
+     </div>
+    </div>
+    <div class="SideBar">
+    <div class="BloodDonaterButton" id="DonaterButton">
+    <div class="B1" onclick="toggleDropdown()">
+    <b>Donate Blood</b>
+    <div class="dropdown-content" id="DDshow">
+    <a href="EnterDonaterDetails.aspx">Enter Donater Details</a>
+    <a href="UpdateDonaterDetails.aspx">Update Donater Details</a>
+  </div>
+    </div>
+    </div>
+    <div class="BloodSearchButton">
+    <div class="B2">
+   <a href="FindDonaterDetails.aspx" style="text-decoration:none; color:White;">Find Blood Group</a>
+    </div>
+    </div>
+    </div>
+    <div class="ContentViewer">
+    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        
+    </asp:ContentPlaceHolder>
+    </div>
+   
+    </div>
+    </form>
+</body>
+<script type="text/javascript">
+    function toggleDropdown() {
+        var dropdown = document.getElementById("DDshow");
+
+        if (dropdown.style.display === "block") {
+            dropdown.style.display = "none";
+        } else {
+            dropdown.style.display = "block";
+        }
+    }
+</script>
+</html>

@@ -1,0 +1,196 @@
+﻿.EnterDonaterDetailsBody
+{
+    height:562px;
+    width:1145px;
+    border:1px solid black;
+}
+.EnterDonaterDetailsForm
+{
+    height:400px;
+    width:500px;
+    border:1px solid black;
+    margin-left:300px;
+    margin-top:70px;
+}
+.EnterDonaterDetailsFormHeading
+{
+    height:54px;
+    width:500px;
+    border:1px solid black;
+     background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+}
+.EnterDonaterDetailsFormHeadingTitle
+{
+    margin-top:15px;
+    margin-left:150px;
+    font-size:20px;
+    color:White;
+}
+.EnterDonaterNamediv
+{
+    margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+}
+.EnterDonaterNameTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+#txtEnterDonaterDetailsFullName
+{
+    height:15px;
+}
+.EnterDonaterPhNodiv
+{
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+}
+.EnterDonaterPHNOTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.EnterDonaterBloodGroupdiv
+{
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+}
+.EnterDonaterBloodGroupTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.EnterDonaterAgediv
+{
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+   margin-top:10px;
+}
+.EnterDonaterAgeTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.EnterDonaterGmaildiv
+{
+    margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+}
+.EnterDonaterGmailTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+ }
+ .EnterDonaterDistrictNamediv
+ {
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+ }
+ .EnterDonaterDistrictNameTextdiv
+ {
+     margin-left:10px;
+    margin-top:2px;
+     
+ }
+ .EnterDonaterBlockNamediv
+ {
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+ }
+ .EnterDonaterBlockNameTextdiv
+ {
+     margin-left:10px;
+    margin-top:2px;
+ }
+ .EnterDonaterVillageNamediv
+ {
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+ }
+ .EnterDonaterVillageNameTextdiv
+ {
+     margin-left:10px;
+    margin-top:2px;
+     
+ }
+ 
+ .LeftEnterDonaterDetailsdiv
+ {
+     height:270px;
+     width:240px;
+     border:1px solid white;
+     float:left;
+ }
+ .RightEnterDonaterDetailsdiv
+ {
+   height:270px;
+     width:240px;
+     border:1px solid white; 
+     float:left; 
+     margin-left:10px;
+ }
+ .EnterDonaterDetailsSubmitButton
+ {
+    margin-top:20px;
+    margin-left:200px;
+ }
+ .btmEnterDonaterDetailsButton
+ {
+     width:60px;
+     border-radius:15px;
+     font-weight:bold;
+     color:White;
+     font-size:20px;
+     background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+ }
+ .btmEnterDonaterDetailsButton:hover
+ {
+  cursor:pointer;
+  background:red;
+ }
+ .Showoutput
+ {
+   margin-top:5px;
+   margin-left:190px;
+   font-size:30px;
+   color:Green;
+   font-weight:bold;
+ }
+ .CancleButton
+ {
+     margin-left:1100px;
+     border:1px solid black;
+     height:30px;
+     width:30px;
+     background-color:Red;
+     color:Black;
+     aling-item:center;
+     display:flex;
+     margin-top:10px;
+     
+ }
+.EnterDonaterDetailsCancleButton:hover
+ {
+     background-color:red;
+     color:white;
+ }
+ .lblCancleButton:hover
+ {
+     margin-left:8px;
+     margin-top:5px;
+     background-color:Red;
+     
+ }

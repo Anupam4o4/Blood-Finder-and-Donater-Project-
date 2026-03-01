@@ -1,0 +1,5 @@
+C:\Users\ar057\onedrive\documents\visual studio 2010\Projects\BloodGroupFinderProject\Dataacceslayer\bin\Debug\Dataacceslayer.dll
+C:\Users\ar057\onedrive\documents\visual studio 2010\Projects\BloodGroupFinderProject\Dataacceslayer\bin\Debug\Dataacceslayer.pdb
+C:\Users\ar057\onedrive\documents\visual studio 2010\Projects\BloodGroupFinderProject\Dataacceslayer\obj\Debug\Dataacceslayer.dll
+C:\Users\ar057\onedrive\documents\visual studio 2010\Projects\BloodGroupFinderProject\Dataacceslayer\obj\Debug\Dataacceslayer.pdb
+C:\Users\ar057\onedrive\documents\visual studio 2010\Projects\BloodGroupFinderProject\Dataacceslayer\obj\Debug\Dataacceslayer.csprojResolveAssemblyReference.cache

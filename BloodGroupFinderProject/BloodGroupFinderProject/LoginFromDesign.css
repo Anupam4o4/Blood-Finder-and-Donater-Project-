@@ -1,0 +1,45 @@
+﻿.Box
+{
+    height:600px;
+    width:1340px;
+    border:1px solid black;
+    background:radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+.Loginbox
+{
+    height:400px;
+    width:300px;
+    border:1px solid black;
+    margin-left:500px;
+    margin-top:100px;
+    background-color:White;
+    border-radius:10px;
+}
+.Loginbox b
+{
+    font-size:30px;
+    margin-left:75px;
+}
+#lblusername 
+{
+    font-size:15px;
+}
+#lblpassword
+{
+    font-size:15px
+}
+#btmLogin
+{
+    height:30px;
+    width:100px;
+    border:1px solid tranparent;
+    font-weight:bold;
+    border-radius:14px;
+    background: radial-gradient(circle,rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+   color:White;
+   cursor:pointer;
+}
+.RegPageTransfer:hover
+{
+    color:Red;
+}

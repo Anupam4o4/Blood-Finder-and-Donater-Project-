@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BloodGroupFinderProject", "BloodGroupFinderProject\BloodGroupFinderProject.csproj", "{978FA52F-B092-4464-AB53-754EA9C0CD78}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{786639AC-CDCC-4F28-9D32-D66A6EEF82BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dataacceslayer", "Dataacceslayer\Dataacceslayer.csproj", "{35A8DFD3-4C86-4FB6-B30F-BC78A5722C0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLogicLayer", "BusinessLogicLayer\BusinessLogicLayer.csproj", "{51535EF4-1050-4B62-BC71-7725CABF247E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{978FA52F-B092-4464-AB53-754EA9C0CD78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{978FA52F-B092-4464-AB53-754EA9C0CD78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{978FA52F-B092-4464-AB53-754EA9C0CD78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{978FA52F-B092-4464-AB53-754EA9C0CD78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35A8DFD3-4C86-4FB6-B30F-BC78A5722C0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35A8DFD3-4C86-4FB6-B30F-BC78A5722C0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35A8DFD3-4C86-4FB6-B30F-BC78A5722C0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35A8DFD3-4C86-4FB6-B30F-BC78A5722C0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51535EF4-1050-4B62-BC71-7725CABF247E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51535EF4-1050-4B62-BC71-7725CABF247E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51535EF4-1050-4B62-BC71-7725CABF247E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51535EF4-1050-4B62-BC71-7725CABF247E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

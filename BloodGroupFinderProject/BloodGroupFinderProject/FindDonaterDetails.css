@@ -1,0 +1,96 @@
+﻿.FindDonaterDetailsBody
+{
+     height:562px;
+    width:1145px;
+    border:1px solid black;
+}
+.DonaterComboboxChoosenDiv
+{
+   height:258px;
+   width:343px;
+   border:1px solid black;
+   margin-left:300px;
+   margin-top:100px;
+}
+.DonaterComboboxChoosenDivHeading
+{
+    height:40px;
+    width:343px;
+    background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+    color:White;
+    font-weight:bold;
+    border:1px solid black;
+}
+.DonaterComboboxChoosenDivTitle
+{
+    margin-top:10px;
+    margin-left:20px;
+}
+.DDSelectDistrictClass
+{
+    Height:20px ;
+    Width:188px;
+}
+.SelectDonaterDistrictdiv
+{
+    margin-top:5px;
+    margin-left:70px;
+}
+.DDSelectBlockClass
+{
+      Height:20px ;
+    Width:188px;
+}
+.DDSelectVillageClass
+{ Height:20px ;
+    Width:188px;
+    
+}
+.DDSelectBloodGroupClass
+{
+ Height:20px ;
+    Width:188px;   
+}
+.SelectDonaterBloodGroupdiv
+{
+    
+    margin-top:5px;
+    margin-left:70px;
+}
+.SelectDonaterVillagediv
+{
+   
+    margin-top:5px;
+    margin-left:70px; 
+}
+.SelectDonaterBlockdiv
+{
+    
+    margin-top:5px;
+    margin-left:70px;
+}
+.ShowDonaterDetailsDiv
+{
+    margin-top:50px;
+    margin-left:50px;
+}
+
+.Cancle
+{
+    margin-left:1100px;
+     border:1px solid black;
+     height:30px;
+     width:30px;
+     background-color:Red;
+     color:Black;
+     aling-item:center;
+     display:flex;
+     margin-top:10px;
+}
+
+.FindDonaterDetailsCnacleButton:hover
+{
+    background-color:Red;
+    color:White;
+    font-weight:bold;
+}

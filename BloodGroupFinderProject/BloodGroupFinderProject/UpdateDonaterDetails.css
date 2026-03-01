@@ -1,0 +1,262 @@
+﻿.UpdateDonaterDetailsBody
+{
+    height:562px;
+    width:1145px;
+    border:1px solid black;
+}
+.UpdatePageDeleteButtom
+{
+    margin-left:1100px;
+   
+     margin-top:10px;
+}
+.UpdatedonaterDetailsCancleButtonClass
+{
+    background-color:White;
+    color:Red;
+   font-weight:bold;
+}
+.UpdatedonaterDetailsCancleButtonClass:hover
+{
+    background-color:Red;
+    color:White;
+}
+.txtSearchDonaterDetailsClass
+{
+    
+}
+.SearchSlotHeading
+{
+    height:50px;
+    width:200px;
+    border:1px solid black;
+    background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+    color:White;
+}
+.txtSearchDonaterDetailsClass
+{
+    border:2px solid black;
+}
+.SearchboxDiv
+{
+    margin-left:30px;
+    margin-top:40px;
+    float:left;
+   
+}
+.UpdateDetailsBox
+{
+    height:400px;
+    width:500px;
+    border:1px solid black;
+    margin-left:350px;
+    margin-top:70px; 
+}
+
+
+.UpdateDonaterDetailsFormHeading
+{
+    height:54px;
+    width:500px;
+    border:1px solid black;
+     background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+}
+.UpdateDonaterDetailsFormHeadingTitle
+{
+    margin-top:15px;
+    margin-left:150px;
+    font-size:20px;
+    color:White;
+}
+.UpdateDonaterNamediv
+{
+    margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+}
+.UpdateDonaterNameTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.UpdateDonaterIddiv
+{
+    margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+}
+.UpdateDonaterIdTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+#txtUpdateDonaterDetailsFullName
+{
+    height:15px;
+}
+.UpdateDonaterPhNodiv
+{
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+}
+.UpdateDonaterPHNOTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.UpdateDonaterBloodGroupdiv
+{
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+}
+.UpdateDonaterBloodGroupTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.UpdateDonaterAgediv
+{
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+   margin-top:10px;
+}
+.UpdateDonaterAgeTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+}
+.UpdateDonaterGmaildiv
+{
+    margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+}
+.UpdateDonaterGmailTextdiv
+{
+    margin-left:10px;
+    margin-top:2px;
+ }
+ .UpdateDonaterDistrictNamediv
+ {
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+ }
+ .UpdateDonaterDistrictNameTextdiv
+ {
+     margin-left:10px;
+    margin-top:2px;
+     
+ }
+ .UpdateDonaterBlockNamediv
+ {
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+ }
+ .UpdateDonaterBlockNameTextdiv
+ {
+     margin-left:10px;
+    margin-top:2px;
+ }
+ .UpdateDonaterVillageNamediv
+ {
+     margin-left:10px;
+    margin-top:5px;
+   font-weight:bold;
+    margin-top:10px;
+ }
+ .UpdateDonaterVillageNameTextdiv
+ {
+     margin-left:10px;
+    margin-top:2px;
+     
+ }
+ 
+ .LeftUpdateDonaterDetailsdiv
+ {
+     height:270px;
+     width:240px;
+     border:1px solid white;
+     float:left;
+ }
+ .RightUpdateDonaterDetailsdiv
+ {
+   height:270px;
+     width:240px;
+     border:1px solid white; 
+     float:left; 
+     margin-left:10px;
+ }
+ .UpdateDonaterDetailsSubmitButton
+ {
+    margin-top:20px;
+    margin-left:200px;
+ }
+ .btmUpdateDonaterDetailsButton
+ {
+     width:60px;
+     border-radius:15px;
+     font-weight:bold;
+     color:White;
+     font-size:20px;
+     background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+ }
+ .btmUpdateDonaterDetailsButton:hover
+ {
+  cursor:pointer;
+  background:red;
+ }
+ .Showoutput
+ {
+   margin-top:5px;
+   margin-left:190px;
+   font-size:30px;
+   color:Green;
+   font-weight:bold;
+ }
+ .CancleButton
+ {
+     margin-left:1100px;
+     border:2px solid black;
+     height:30px;
+     width:30px;
+     background-color:Red;
+     color:Black;
+     aling-item:center;
+     display:flex;
+     margin-top:10px;
+     
+ }
+ .CancleButton:hover
+ {
+     background-color:White;
+     color:Red;
+ }
+ .lblCancleButton:hover
+ {
+     margin-left:8px;
+     margin-top:5px;
+     background-color:Red;
+     
+ }
+ .btmGetDonaterdetailsClass
+ {
+     margin-left:10px;
+     border-radius:15px;
+     background:linear-gradient(135deg, #ff6b6b, #ee5a24);
+     font-weight:bold;
+     color:White;
+ }
+ .btmGetDonaterdetailsClass:hover
+ {
+     cursor:pointer;
+     background-color:Red;
+ }

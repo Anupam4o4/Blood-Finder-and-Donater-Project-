@@ -1,0 +1,58 @@
+﻿.Dashboardbody
+{
+    height:566px;
+    width:1148px;
+    border:1px solid black;
+    
+}
+
+
+
+.Container{
+   height: 566px;
+    width: 1148px;
+    overflow: hidden;
+    position:relative;
+}
+.imgcontainer{
+   width: 1148px;              
+    display: flex;
+    animation: slide 15s infinite;
+}
+.imgcontainer img{
+    width: 100%;               
+    height: 566px;
+    flex-shrink: 0;
+}
+@keyframes slide{
+    0%{
+        transform: translateX(0);
+    }
+    20%{
+       transform: translateX(0);
+    }
+    25%{
+        transform: translateX(-100%);
+    }
+    40%{
+        transform: translateX(-100%);
+    }
+    45%{
+        transform: translateX(-200%);
+    }
+    60%{
+        transform: translateX(-200%);
+    }
+    65%{
+        transform: translateX(-300%);
+    }
+    80%{
+        transform: translateX(-300%);
+    }
+    85%{
+        transform: translateX(-400%);
+    }
+    100%{
+        transform: translateX(-400%);
+    }
+}
